@@ -5,9 +5,9 @@
 - `Data_cleaning.ipynb` — Data quality audit, UTC-to-IST standardization, deduplication, refund linking & cost-sheet join
 - `Experiment_analysis.ipynb` — A/B test SRM & balance checks, hypothesis tests, 95% confidence intervals & weekly novelty analysis
 - `Bonus_analysis.ipynb` — Daytime habit spillover (Difference-in-Differences) & 4-week demand forecast (Weeks 17–20)
-- `Schema_and_load.sql` — MySQL database schema, bulk CSV ingestion & audit log
-- `Business_questions.sql` — SQL queries answering all 12 business questions
-- `Economics.sql` — Margin waterfall by hour band, city, and experiment group
+- `schema_and_load.sql` — MySQL database schema, bulk CSV ingestion & audit log
+- `12_business_questions.sql` — SQL queries answering all 12 business questions
+- `unit_economics.sql` — Margin waterfall by hour band, city, and experiment group
 
 ---
 
